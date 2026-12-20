@@ -8,7 +8,8 @@
     "freepi-proxy": "./freepi-proxy"
   },
   "scripts": {
-    "start": "node src/main.ts",
+    "start": "node gateway.mjs",
+    "start:local": "node src/main.ts",
     "start:bun": "bun src/main.ts",
     "test": "node --test test/*.test.ts",
     "test:e2e": "FREEPI_E2E=1 node --test test/e2e.test.ts"
